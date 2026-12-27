@@ -1,6 +1,20 @@
 # Plugin Store
 
+English | [简体中文](README.zh-CN.md)
+
 `local.plugin-store` is an owner-only Pi Roam app for browsing, searching, installing, updating, and managing Pi Roam plugins inside Pi Roam. Open **Plugin Store** directly from the **Home** tile, **Settings → This Pi → Plugin Store**, or **⌘K → Open Plugin Store**. The interface supports **English** and **Simplified Chinese (`zh-Hans`)**.
+
+![Plugin Store catalog view](docs/screenshots/store-en.png)
+
+## Screenshots
+
+### Home launcher tile
+
+![Plugin Store tile on Home](docs/screenshots/home-en.png)
+
+### Plugin details & native install flow
+
+![Plugin details sheet](docs/screenshots/details-en.png)
 
 ## Install
 
