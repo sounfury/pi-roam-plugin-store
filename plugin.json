@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "local.plugin-store",
+	"version": "0.2.0",
+	"title": "Plugin Store",
+	"description": "Browse, search, and install Pi Roam plugins from official author repositories, the community directory, built-in plugins, and custom catalogs.",
+	"requires": ["pi.control", "pi.chrome", "pi.home"]
+}
